@@ -14,6 +14,8 @@ import { PromoV010 } from './v010/PromoV010';
 import { V010_DURATION } from './v010/timing';
 import { DemoV010 } from './v010/demo/DemoV010';
 import { V010_DEMO_DURATION } from './v010/demo/V010DemoScene';
+import { FlowV010 } from './v010/flow/FlowV010';
+import { V010_FLOW_DURATION } from './v010/flow/V010FlowScene';
 
 export interface PromoProps {
   locale?: Locale;
@@ -121,6 +123,25 @@ const Root: React.FC = () => (
       id="V010DemoEN"
       component={DemoV010}
       durationInFrames={V010_DEMO_DURATION}
+      fps={FPS}
+      width={1920}
+      height={1080}
+      defaultProps={{ locale: 'en' }}
+    />
+    {/* v0.10.0 Focused Fast-Browsing Flow (Scheme A, 23.5 s) */}
+    <Composition
+      id="V010FlowZH"
+      component={FlowV010}
+      durationInFrames={V010_FLOW_DURATION}
+      fps={FPS}
+      width={1920}
+      height={1080}
+      defaultProps={{ locale: 'zh' }}
+    />
+    <Composition
+      id="V010FlowEN"
+      component={FlowV010}
+      durationInFrames={V010_FLOW_DURATION}
       fps={FPS}
       width={1920}
       height={1080}

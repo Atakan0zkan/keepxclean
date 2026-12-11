@@ -18,6 +18,9 @@
     "export:v010:demo": "node scripts/export-v010-demo.mjs",
     "export:v010:demo:zh": "node scripts/export-v010-demo.mjs zh",
     "export:v010:demo:en": "node scripts/export-v010-demo.mjs en",
+    "export:v010:flow": "node scripts/export-v010-flow.mjs",
+    "export:v010:flow:zh": "node scripts/export-v010-flow.mjs zh",
+    "export:v010:flow:en": "node scripts/export-v010-flow.mjs en",
     "encode:web": "node scripts/encode-web.mjs"
   },
   "dependencies": {
